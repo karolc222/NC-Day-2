@@ -1,0 +1,4 @@
+C:\Users\carol\source\repos\MyFirstProject\MyFirstProject\obj\Debug\net8.0\MyFirstProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\carol\source\repos\MyFirstProject\MyFirstProject\obj\Debug\net8.0\MyFirstProject.AssemblyInfoInputs.cache
+C:\Users\carol\source\repos\MyFirstProject\MyFirstProject\obj\Debug\net8.0\MyFirstProject.AssemblyInfo.cs
+C:\Users\carol\source\repos\MyFirstProject\MyFirstProject\obj\Debug\net8.0\MyFirstProject.csproj.CoreCompileInputs.cache

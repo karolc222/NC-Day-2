@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "MyFirstProject": {
+      "commandName": "Project",
+      "commandLineArgs": "Caro, 30, \"The perfume\"\r\n"
+    }
+  }
+}
